@@ -17,13 +17,21 @@ app.get("/", (req, res) => {
   res.json({
     status: "ok",
     service: "remote-backend",
-    message: "Backend is running"
+    message: "Backend đang chạy"
+  });
+});
+
+app.get("/ai/health", (req, res) => {
+  res.json({
+    status: "ok",
+    engine: "ai-studio"
   });
 });
 
 app.get("/health", (req, res) => {
   res.json({ status: "ok" });
 });
+
 
 
 app.post("/auth/login", (req, res) => {
